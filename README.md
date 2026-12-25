@@ -23,7 +23,7 @@ I'm wrapping up **Semester 1** and heading into **Semester 2** — using GitHub 
 
 - **[global-leed-buildings-atlas](https://github.com/pranshu-111/global-leed-buildings-atlas)** ([Live 3D Demo](https://global-leed-buildings-atlas.vercel.app)) — Interactive 3D globe-to-Mercator visualization mapping global LEED-certified green building space across 31 markets (`React 19`, `TypeScript`, `Three.js`, custom `GLSL` shaders).
 - **[civil-beam-calculater](https://github.com/pranshu-111/civil-beam-calculater)** — Civil engineering beam analyzer in **C + Python** (`v1`: central point load stress; `v2`: eccentric point load, UDL, combined loading, station table & `matplotlib` SFD/BMD plotter).
-- **[pranshu-portfolio](https://github.com/pranshu-111/pranshu-portfolio)** ([Live Site](https://pranshu-portfolioidk.vercel.app)) — Interactive portfolio featuring an 8-semester Petronas Twin Towers architectural blueprint with Starry Night motion graphics.
+- **[pranshu-portfolio](https://github.com/pranshu-111/pranshu-portfolio)** ([Live Site](https://pranshu-patel.pages.dev)) — Interactive portfolio featuring an 8-semester Petronas Twin Towers architectural blueprint with Starry Night motion graphics.
 
 ---
 
@@ -46,4 +46,4 @@ I'm wrapping up **Semester 1** and heading into **Semester 2** — using GitHub 
 
 Always happy to connect with fellow civil engineering students, seniors, alumni, and engineers working in structural, construction, BIM, or engineering tech.
 
-> **Portfolio:** [pranshu-portfolioidk.vercel.app](https://pranshu-portfolioidk.vercel.app) · **LinkedIn:** [Pranshu Patel](https://www.linkedin.com/in/pranshu-patel-1046a1410) · **GitHub:** [@pranshu-111](https://github.com/pranshu-111)
+> **Portfolio:** [pranshu-patel.pages.dev](https://pranshu-patel.pages.dev) · **LinkedIn:** [Pranshu Patel](https://www.linkedin.com/in/pranshu-patel-1046a1410) · **GitHub:** [@pranshu-111](https://github.com/pranshu-111)
