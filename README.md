@@ -21,14 +21,15 @@ I'm wrapping up **Semester 1** and heading into **Semester 2** — using GitHub 
 
 ### 🛠️ Public Projects
 
-- **[civil-beam-calculater](https://github.com/pranshu-111/civil-beam-calculater)** — A lightweight CLI tool in **C** that calculates maximum bending moment (`P × L / 4`), section modulus (`b × d² / 6`), and maximum bending stress (`M / Z`) for a simply supported rectangular beam under a central point load.
-- **[pranshu-portfolio](https://github.com/pranshu-111/pranshu-portfolio)** ([Live Site](https://pranshu-111.github.io/pranshu-portfolio/)) — Interactive portfolio featuring an 8-semester Petronas Twin Towers architectural blueprint.
+- **[global-leed-buildings-atlas](https://github.com/pranshu-111/global-leed-buildings-atlas)** ([Live 3D Demo](https://global-leed-buildings-atlas.vercel.app)) — Interactive 3D globe-to-Mercator visualization mapping global LEED-certified green building space across 31 markets (`React 19`, `TypeScript`, `Three.js`, custom `GLSL` shaders).
+- **[civil-beam-calculater](https://github.com/pranshu-111/civil-beam-calculater)** — Civil engineering beam analyzer in **C + Python** (`v1`: central point load stress; `v2`: eccentric point load, UDL, combined loading, station table & `matplotlib` SFD/BMD plotter).
+- **[pranshu-portfolio](https://github.com/pranshu-111/pranshu-portfolio)** ([Live Site](https://pranshu-portfolioidk.vercel.app)) — Interactive portfolio featuring an 8-semester Petronas Twin Towers architectural blueprint with Starry Night motion graphics.
 
 ---
 
 ### 🚧 Next Up (Semester 2 Goals)
 
-- Upgrade `civil-beam-calculater` to **v2**: UDL, eccentric loads, and **Python SFD & BMD plots** (tied directly to MOS)
+- Add cantilever/overhanging beam modes & deflection (`EI`) to `civil-beam-calculater`
 - Organize clean **EGD / CAD** practice drawings and templates
 - Build a beginner **Python + Civil Engineering** mini-project alongside *Fundamental of AI*
 - Initiate the founding effort for an **ASCE Student Chapter at GEC Modasa** after Semester 1 end-sem exams
@@ -37,7 +38,7 @@ I'm wrapping up **Semester 1** and heading into **Semester 2** — using GitHub 
 
 ### 🧰 Currently Learning & Using
 
-`C` · `HTML` · `Git & GitHub` · `Engineering Graphics / CAD` · `Python (getting started)`
+`C` · `Python (NumPy / Matplotlib)` · `TypeScript / React` · `Three.js` · `HTML / Tailwind` · `Git & GitHub` · `Engineering Graphics / CAD`
 
 ---
 
@@ -45,4 +46,4 @@ I'm wrapping up **Semester 1** and heading into **Semester 2** — using GitHub 
 
 Always happy to connect with fellow civil engineering students, seniors, alumni, and engineers working in structural, construction, BIM, or engineering tech.
 
-> **Portfolio:** [pranshu-111.github.io/pranshu-portfolio](https://pranshu-111.github.io/pranshu-portfolio/) · **LinkedIn:** [Pranshu Patel](https://www.linkedin.com/in/pranshu-patel-1046a1410) · **GitHub:** [@pranshu-111](https://github.com/pranshu-111)
+> **Portfolio:** [pranshu-portfolioidk.vercel.app](https://pranshu-portfolioidk.vercel.app) · **LinkedIn:** [Pranshu Patel](https://www.linkedin.com/in/pranshu-patel-1046a1410) · **GitHub:** [@pranshu-111](https://github.com/pranshu-111)
