@@ -22,15 +22,16 @@ I'm wrapping up **Semester 1** and heading into **Semester 2** — using GitHub 
 ### 🛠️ Public Projects
 
 - **[civil-beam-calculater](https://github.com/pranshu-111/civil-beam-calculater)** — A lightweight CLI tool in **C** that calculates maximum bending moment (`P × L / 4`), section modulus (`b × d² / 6`), and maximum bending stress (`M / Z`) for a simply supported rectangular beam under a central point load.
-- **[pranshu-portfolio](https://github.com/pranshu-111/pranshu-portfolio)** — My personal portfolio site built with HTML.
+- **[pranshu-portfolio](https://github.com/pranshu-111/pranshu-portfolio)** ([Live Site](https://pranshu-111.github.io/pranshu-portfolio/)) — Interactive portfolio featuring an 8-semester Petronas Twin Towers architectural blueprint.
 
 ---
 
 ### 🚧 Next Up (Semester 2 Goals)
 
-- Extend the beam calculator for **UDL / multiple load cases** and visualize **SFD & BMD** (directly tied to MOS)
+- Upgrade `civil-beam-calculater` to **v2**: UDL, eccentric loads, and **Python SFD & BMD plots** (tied directly to MOS)
 - Organize clean **EGD / CAD** practice drawings and templates
 - Build a beginner **Python + Civil Engineering** mini-project alongside *Fundamental of AI*
+- Initiate the founding effort for an **ASCE Student Chapter at GEC Modasa** after Semester 1 end-sem exams
 
 ---
 
@@ -44,4 +45,4 @@ I'm wrapping up **Semester 1** and heading into **Semester 2** — using GitHub 
 
 Always happy to connect with fellow civil engineering students, seniors, alumni, and engineers working in structural, construction, BIM, or engineering tech.
 
-> *GitHub:* [@pranshu-111](https://github.com/pranshu-111)
+> **Portfolio:** [pranshu-111.github.io/pranshu-portfolio](https://pranshu-111.github.io/pranshu-portfolio/) · **LinkedIn:** [Pranshu Patel](https://www.linkedin.com/in/pranshu-patel-1046a1410) · **GitHub:** [@pranshu-111](https://github.com/pranshu-111)
