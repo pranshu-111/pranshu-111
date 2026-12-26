@@ -22,7 +22,7 @@ I'm wrapping up **Semester 1** and heading into **Semester 2** — using GitHub 
 ### 🛠️ Public Projects
 
 - **[global-leed-buildings-atlas](https://github.com/pranshu-111/global-leed-buildings-atlas)** ([Live 3D Demo](https://global-leed-buildings-atlas.vercel.app)) — Interactive 3D globe-to-Mercator visualization mapping global LEED-certified green building space across 31 markets (`React 19`, `TypeScript`, `Three.js`, custom `GLSL` shaders).
-- **[civil-beam-calculater](https://github.com/pranshu-111/civil-beam-calculater)** — Civil engineering beam analyzer in **C + Python** (`v1`: central point load stress; `v2`: eccentric point load, UDL, combined loading, station table & `matplotlib` SFD/BMD plotter).
+- **[civil-beam-calculater](https://github.com/pranshu-111/civil-beam-calculater)** ([Live Web App](https://beam-analyzer.pages.dev)) — Interactive web calculator + **C & Python** toolkit for Simply Supported & Cantilever beams (`P + UDL`, reactions, `M_max`, `σ_max`, deflection `δ`, CSV export, SFD/BMD diagrams & GitHub Actions CI).
 - **[pranshu-portfolio](https://github.com/pranshu-111/pranshu-portfolio)** ([Live Site](https://pranshu-patel.pages.dev)) — Interactive portfolio featuring an 8-semester Petronas Twin Towers architectural blueprint with Starry Night motion graphics.
 
 ---
